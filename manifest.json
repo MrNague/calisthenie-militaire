@@ -1,0 +1,10 @@
+{
+  "name": "Calisthénie Militaire",
+  "short_name": "CaliMil",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#141a12",
+  "theme_color": "#1f2a1c",
+  "lang": "fr",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
