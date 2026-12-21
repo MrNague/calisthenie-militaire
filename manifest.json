@@ -3,8 +3,8 @@
   "short_name": "CaliMil",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#141a12",
-  "theme_color": "#1f2a1c",
+  "background_color": "#070b08",
+  "theme_color": "#070b08",
   "lang": "fr",
   "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
 }
